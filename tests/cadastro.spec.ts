@@ -6,7 +6,7 @@ test.describe('Funcionalidade: Cadastro', () => {
         const cadastroPage = new CadastroPage(page);
 
         await cadastroPage.navegar();
-        await cadastroPage.realizarCadastro('Andre', 'test@qa.com.br', 'test123')
+        await cadastroPage.realizarCadastro('Andre', 'test@qa.com', 'test123')
         await cadastroPage.validarCadastro()
         
     })

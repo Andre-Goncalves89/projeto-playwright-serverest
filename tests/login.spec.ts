@@ -7,7 +7,7 @@ test.describe('Funcionalidade: Login', () => {
         const loginPage = new LoginPage(page);
 
         await loginPage.navegar()
-        await loginPage.fazerLogin('test@qa.com', 'admin123')
+        await loginPage.fazerLogin('test@qa.com', 'test123')
 
         await expect(page).toHaveURL(/.*home/)
     })
